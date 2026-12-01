@@ -53,10 +53,10 @@ class ProfileTabScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 16),
-          _ProfileOption(icon: Icons.bookmark_outline_rounded, title: 'Saved Halts & Frequent Routes'),
-          _ProfileOption(icon: Icons.account_balance_wallet_outlined, title: 'Gamana Refund Wallet (Rs. 0)'),
+          const _ProfileOption(icon: Icons.bookmark_outline_rounded, title: 'Saved Halts & Frequent Routes'),
+          const _ProfileOption(icon: Icons.account_balance_wallet_outlined, title: 'Gamana Refund Wallet (Rs. 0)'),
           _ProfileOption(icon: Icons.translate_rounded, title: 'App Language ($preferredLanguage)'),
-          _ProfileOption(icon: Icons.shield_outlined, title: 'Safety & Emergency Contacts'),
+          const _ProfileOption(icon: Icons.shield_outlined, title: 'Safety & Emergency Contacts'),
           const SizedBox(height: 18),
           OutlinedButton.icon(
             onPressed: () {
