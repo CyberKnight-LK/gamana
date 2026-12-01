@@ -1,0 +1,20 @@
+# Gamana — Codemagic cloud build (APK)
+# Repo root = this folder. Codemagic reads this file automatically.
+workflows:
+  gamana-android-apk:
+    name: Gamana Android APK
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Analyze code
+        script: flutter analyze
+      - name: Build release APK
+        script: flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/app-release.apk

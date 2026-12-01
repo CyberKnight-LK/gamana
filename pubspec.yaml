@@ -1,0 +1,31 @@
+name: gamana
+description: Gamana - Smart Bus Travel Across Sri Lanka (Demo Flutter App)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  qr_flutter: ^4.1.0
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  share_plus: ^10.1.2
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+# image 4.11.0 calls ZLibDecoder.decodeLazy, which does not exist in
+# archive 4.0.9 (the max pdf 3.12 allows), so pin image to 4.5.4.
+dependency_overrides:
+  image: 4.5.4
+
+flutter:
+  uses-material-design: true
