@@ -86,11 +86,11 @@ class _ProfileSetupScreenState extends State<ProfileSetupScreen> {
                 ),
               ),
               const SizedBox(height: 24),
-              _FieldLabel(icon: Icons.person_outline_rounded, label: 'Full Name'),
+              const _FieldLabel(icon: Icons.person_outline_rounded, label: 'Full Name'),
               const SizedBox(height: 8),
               TextField(controller: _nameController),
               const SizedBox(height: 18),
-              _FieldLabel(icon: Icons.phone_outlined, label: 'Mobile Number'),
+              const _FieldLabel(icon: Icons.phone_outlined, label: 'Mobile Number'),
               const SizedBox(height: 8),
               TextField(
                 controller: _phoneController,
@@ -109,7 +109,7 @@ class _ProfileSetupScreenState extends State<ProfileSetupScreen> {
                 ),
               ),
               const SizedBox(height: 18),
-              _FieldLabel(icon: Icons.translate_rounded, label: 'Preferred Language'),
+              const _FieldLabel(icon: Icons.translate_rounded, label: 'Preferred Language'),
               const SizedBox(height: 10),
               Row(
                 children: _languages.map((lang) {
@@ -154,7 +154,7 @@ class _ProfileSetupScreenState extends State<ProfileSetupScreen> {
                 }).toList(),
               ),
               const SizedBox(height: 18),
-              _FieldLabel(icon: Icons.location_on_outlined, label: 'Home Town / Frequent Stop'),
+              const _FieldLabel(icon: Icons.location_on_outlined, label: 'Home Town / Frequent Stop'),
               const SizedBox(height: 8),
               TextField(
                 controller: _homeController,
